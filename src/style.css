@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+
+:root {
+    --color-bg: #cefafe;
+    --color-yellow: #f0b000;
+    --color-red: #e70009;
+    --color-green: #1da63d;
+    --color-blue: #2600ff;
+    --color-sky-blue: #53eafd;
+    --color-purple: #6d11b1;
+}
+
+@theme {
+    --color-bg: var(--color-bg);
+    --color-yellow: var(--color-yellow);
+    --color-red: var(--color-red);
+    --color-green: var(--color-green);
+    --color-blue: var(--color-blue);
+    --color-sky-blue: var(--color-sky-blue);
+    --color-purple: var(--color-purple);
+}

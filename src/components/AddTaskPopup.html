@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Task</title>
+    <link rel="stylesheet" href="../output.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dangrek&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Moulpali&family=Outfit:wght@100..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=TikTok+Sans:opsz,wght@12..36,300..900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <style>
+      body {
+        font-family: "Outfit", sans-serif;
+        padding-left: 200px;
+        padding-right: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="flex flex-col gap-y-6 items-start w-125 h-fit p-12 rounded-xl shadow-xl shadow-gray-200">
+      <!-- <section class="w-full h-fit flex justify-between">
+        <p class="font-bold text-xl">Add Task</p>
+        <button>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </section>
+      <section class="flex flex-col gap-y-2 items-start">
+        <label for="taskName" class="font-bold">Task</label>
+        <section class="border-2 border-sky-blue px-4 py-1.5 w-76 rounded-xl">
+          <input
+            type="text"
+            name="taskName"
+            id="taskName"
+            placeholder="Web Homework"
+            class="focus:outline-none"
+          />
+        </section>
+      </section>
+      <section class="flex flex-col w-full gap-y-2 items-start">
+        <label for="priority" class="font-bold">Priority</label>
+        <section class="flex gap-x-4">
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-red hover:bg-red hover:text-white transition">
+            High
+          </button>
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-yellow hover:bg-yellow hover:text-white transition">
+            Medium
+          </button>
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-green hover:bg-green hover:text-white transition">
+            Low
+          </button>
+        </section>
+      </section>
+      <section class="flex flex-col w-full gap-y-2 items-start">
+        <label for="priority" class="font-bold">Status</label>
+        <section class="flex gap-x-4">
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-sky-blue">
+            To Do
+          </button>
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-sky-blue">
+            Progress
+          </button>
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-sky-blue">
+            Done
+          </button>
+        </section>
+      </section>
+      <section class="w-full flex justify-end ">
+        <button class="text-white font-bold bg-purple rounded-xl px-6 py-2">
+          Add
+        </button>
+      </section> -->
+    </main>
+    <section
+      id="modalOverlay"
+      class="bg-white flex flex-col gap-y-6 items-start w-125 h-fit p-12 rounded-xl shadow-xl shadow-gray-200"
+    >
+      <section class="w-full h-fit flex justify-between">
+        <p class="font-bold text-xl">Add Task</p>
+        <button>
+          <i class="fa-solid fa-xmark" id="closeModal"></i>
+        </button>
+      </section>
+      <section class="flex flex-col gap-y-2 items-start">
+        <label for="taskName" class="font-bold">Task</label>
+        <section class="border-2 border-sky-blue px-4 py-1.5 w-76 rounded-xl">
+          <input
+            type="text"
+            name="taskName"
+            id="taskName"
+            placeholder="Web Homework"
+            class="focus:outline-none"
+          />
+        </section>
+      </section>
+      <section class="flex flex-col w-full gap-y-2 items-start">
+        <label for="priority" class="font-bold">Priority</label>
+        <section class="flex gap-x-4">
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-red hover:bg-red hover:text-white transition">
+            High
+          </button>
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-yellow hover:bg-yellow hover:text-white transition">
+            Medium
+          </button>
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-green hover:bg-green hover:text-white transition">
+            Low
+          </button>
+        </section>
+      </section>
+      <section class="flex flex-col w-full gap-y-2 items-start">
+        <label for="priority" class="font-bold">Status</label>
+        <section class="flex gap-x-4">
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-sky-blue">
+            To Do
+          </button>
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-sky-blue">
+            Progress
+          </button>
+          <button class="w-fit px-4 py-1 rounded-xl border-2 border-sky-blue">
+            Done
+          </button>
+        </section>
+      </section>
+      <section class="w-full flex justify-end">
+        <button class="text-white font-bold bg-purple rounded-xl px-6 py-2">
+          Add
+        </button>
+      </section>
+    </section>
+
+    <script src="../js/formJs.js"></script>
+  </body>
+</html>
